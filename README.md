@@ -1,1 +1,3 @@
 # Desarrollo-de-la-industrias-agropecuarias
+Durante la década de los 80 la economía y en consecuencia las políticas argentinas experimentan una modificación sustancial cuyo origen depende de la incorporación del frigorífico a la técnica de la explotación agropecuaria. Se sabe que en 1883 ocurrió la instalación del establecimiento Sansinena y poco después el mismo año el del Anglo Campana y en 1886 el del Anglo las Palmas. Será luego necesario esperar hasta 1902, para agregar a aquéllos, nuevos establecimientos. En consecuencia, cabe admitir que en los primeros años de esa década la industria frigorífica había ya hallado su forma de expresión técnica más acabada.
+
